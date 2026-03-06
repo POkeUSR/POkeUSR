@@ -1,16 +1,38 @@
-## Hi there 👋
+# AI Engineer | LLM Systems | RAG | Automation
 
-<!--
-**POkeUSR/POkeUSR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building production-style AI systems with LLMs, vector databases and automation workflows.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Retrieval-Augmented Generation (RAG)
+- LLM applications
+- AI agents
+- Vector search
+- AI workflow automation
+
+## Tech Stack
+
+Python  
+OpenAI API  
+FAISS  
+LangChain  
+FastAPI  
+Docker  
+n8n  
+
+## Projects
+
+### RAG Document Search
+Production-style RAG pipeline for semantic document search.
+
+### LLM Marketing Assistant
+AI system for generating marketing content.
+
+### AI Generator
+LLM-powered automation tools.
+
+## Currently learning
+
+- vector databases
+- AI agents
+- automation workflows
